@@ -1,0 +1,14 @@
+{
+  "login": {
+    "mobile": "01030549480",
+    "password": "Vodafonetest@5"
+  },
+  "search": {
+    "term": "iPhone 13"
+  },
+  "items": [
+    "iPhone 13",
+    "Samsung Galaxy S24",
+    "Oppo Reno 11"
+  ]
+}

@@ -1,0 +1,9 @@
+<extentreports>
+    <configuration>
+        <encoding>utf-8</encoding>
+        <theme>dark</theme>
+        <reportName>Vodafone Eshop Automation Report</reportName>
+        <documentTitle>Test Execution Report</documentTitle>
+        <timelineEnabled>true</timelineEnabled>
+    </configuration>
+</extentreports>
